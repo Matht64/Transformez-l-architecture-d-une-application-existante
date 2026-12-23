@@ -18,6 +18,7 @@ Format : MADR allégé — **Contexte / Décision / Conséquences**.
 | 0007 | `NoteRelationship` : modèle + DTO, sans factory                        | Acceptée |
 | 0008 | Le WAF est hors du repository                                          | Acceptée |
 | 0009 | Arborescence cible du back-end                                         | Acceptée |
+| 0010 | Arborescence cible du front-end + pattern de state (Zustand)           | Acceptée |
 
 ## Report (hors ADR)
 
